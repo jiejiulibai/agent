@@ -1,0 +1,199 @@
+/* 阶段 3 局部样式：仅作用于 /stage3，不改动全局 CSS。 */
+
+.statusRunning {
+  background: #fff7e6;
+  color: #ad6800;
+}
+
+.statusAwait {
+  background: #eef2ff;
+  color: var(--accent);
+}
+
+.statusDone {
+  background: #e7f6f2;
+  color: var(--success);
+}
+
+.statusRejected {
+  background: #feecea;
+  color: var(--error);
+}
+
+.meta {
+  color: var(--muted);
+  font-size: 11px;
+  word-break: break-all;
+}
+
+.empty {
+  margin: 0;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+/* checkpoint 时间线 */
+.timeline {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.event {
+  position: relative;
+  padding: 0 0 16px 22px;
+  border-left: 1px solid var(--border);
+}
+
+.event:last-child {
+  border-left-color: transparent;
+  padding-bottom: 0;
+}
+
+.eventDot {
+  position: absolute;
+  left: -5px;
+  top: 4px;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-soft);
+}
+
+.ePlan .eventDot { background: #7c3aed; box-shadow: 0 0 0 3px #f1e9fe; }
+.eThought .eventDot { background: #2563eb; box-shadow: 0 0 0 3px #e5efff; }
+.eAction .eventDot { background: #0891b2; box-shadow: 0 0 0 3px #e0f5fa; }
+.eObservation .eventDot { background: #0f766e; box-shadow: 0 0 0 3px #e2f4f1; }
+.eCheckpoint .eventDot { background: #d97706; box-shadow: 0 0 0 3px #fff3e0; }
+.eHuman .eventDot { background: #be123c; box-shadow: 0 0 0 3px #ffe9ee; }
+.eFinal .eventDot { background: #15803d; box-shadow: 0 0 0 3px #e6f6ea; }
+
+.eventTitle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  font-size: 13px;
+}
+
+.kind {
+  font-size: 10px;
+  color: var(--muted);
+}
+
+.eventTime {
+  margin-left: auto;
+  color: var(--muted);
+  font-size: 10px;
+  font-variant-numeric: tabular-nums;
+}
+
+.eventDetail {
+  margin: 3px 0 0;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.7;
+  word-break: break-word;
+}
+
+/* 计划步骤 */
+.stepActive {
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.stepDone { color: var(--success); }
+.stepSkipped { color: var(--muted); text-decoration: line-through; }
+
+.stepLabel {
+  display: inline-block;
+  min-width: 40px;
+  font-size: 10px;
+}
+
+/* 工具调用记录 */
+.toolCall {
+  padding: 12px 0;
+  border-bottom: 1px dashed var(--border);
+}
+
+.toolCall:last-child {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+
+.allowed {
+  padding: 1px 7px;
+  border-radius: 999px;
+  background: #e7f6f2;
+  color: var(--success);
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.denied {
+  padding: 1px 7px;
+  border-radius: 999px;
+  background: #feecea;
+  color: var(--error);
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.toolCall details {
+  margin-top: 6px;
+  font-size: 11px;
+}
+
+.toolCall summary {
+  cursor: pointer;
+  color: var(--muted);
+}
+
+.toolCall pre {
+  margin-top: 6px;
+  max-height: 220px;
+  overflow: auto;
+}
+
+/* 草稿与最终报告 */
+.noteBox {
+  width: 100%;
+  min-height: 76px;
+  resize: vertical;
+  margin-bottom: 12px;
+}
+
+.noteLine {
+  margin: 10px 0;
+  padding: 10px 12px;
+  border-left: 3px solid #be123c;
+  border-radius: 0 8px 8px 0;
+  background: #fff5f7;
+  color: #9f1239;
+  font-size: 12px;
+}
+
+.answer {
+  margin: 10px 0;
+  color: var(--text);
+  font-size: 13px;
+  line-height: 1.8;
+  white-space: pre-wrap;
+}
+
+.finalBody {
+  max-height: 320px;
+  overflow: auto;
+}
+
+.sourceRow {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+
+@media (max-width: 900px) {
+  .eventTime { display: none; }
+}

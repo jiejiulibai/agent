@@ -1,0 +1,144 @@
+.answer {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.9;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.cite {
+  display: inline-block;
+  margin: 0 2px;
+  padding: 0 6px;
+  border: 1px solid #c7d2fe;
+  border-radius: 6px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.7;
+  vertical-align: baseline;
+}
+
+.cite:hover,
+.citeActive {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: #fff;
+}
+
+.citeMissing {
+  opacity: 0.4;
+}
+
+.examples {
+  margin-top: 14px;
+}
+
+.example {
+  padding: 6px 10px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface-soft);
+  color: var(--text);
+  font-size: 11px;
+  transition: 0.15s ease;
+}
+
+.example:hover:not(:disabled) {
+  border-color: #c7cbf5;
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.sourceCard {
+  padding: 12px 14px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface-soft);
+  cursor: pointer;
+  transition: 0.15s ease;
+}
+
+.sourceCard + .sourceCard {
+  margin-top: 10px;
+}
+
+.sourceActive {
+  border-color: #a5b4fc;
+  background: var(--surface);
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.08);
+}
+
+.sourceIndex {
+  color: var(--accent);
+  font-weight: 700;
+  font-size: 13px;
+}
+
+.score {
+  margin-left: auto;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.snippet {
+  margin: 10px 0 8px;
+  font-size: 13px;
+  line-height: 1.75;
+  color: var(--text);
+}
+
+.mark {
+  padding: 0 1px;
+  border-radius: 3px;
+  background: #fff2b2;
+  color: inherit;
+  font-weight: 600;
+}
+
+.meta {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.hit {
+  display: inline-flex;
+  padding: 1px 7px;
+  border-radius: 999px;
+  background: #fff2b2;
+  color: #7a5b00;
+  font-size: 10px;
+}
+
+.hint {
+  margin: 0 0 8px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.error {
+  margin: 0;
+  color: var(--error);
+  font-size: 13px;
+}
+
+.details {
+  margin-top: 14px;
+  font-size: 12px;
+}
+
+.details summary {
+  cursor: pointer;
+  color: var(--muted);
+}
+
+.details pre {
+  margin-top: 8px;
+}
+
+@media (max-width: 900px) {
+  .example {
+    font-size: 10px;
+  }
+}

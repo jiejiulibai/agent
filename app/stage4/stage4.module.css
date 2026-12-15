@@ -1,0 +1,253 @@
+/* 阶段 4 局部样式：仅作用于 /stage4，不改动全局 CSS。 */
+
+.meta {
+  color: var(--muted);
+  font-size: 11px;
+  word-break: break-all;
+}
+
+.note {
+  margin: 8px 0 0;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.tenantSelect {
+  min-width: 150px;
+}
+
+/* handoff 时间线 */
+.timeline {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.event {
+  position: relative;
+  padding: 0 0 16px 22px;
+  border-left: 1px solid var(--border);
+}
+
+.event:last-child {
+  border-left-color: transparent;
+  padding-bottom: 0;
+}
+
+.eventDot {
+  position: absolute;
+  left: -5px;
+  top: 4px;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-soft);
+}
+
+.eventTitle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  font-size: 13px;
+}
+
+.eventTime {
+  margin-left: auto;
+  color: var(--muted);
+  font-size: 10px;
+  font-variant-numeric: tabular-nums;
+}
+
+.eventDetail {
+  margin: 4px 0 0;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.7;
+  word-break: break-word;
+}
+
+.roleSupervisor .eventDot { background: #7c3aed; box-shadow: 0 0 0 3px #f1e9fe; }
+.roleResearcher .eventDot { background: #0891b2; box-shadow: 0 0 0 3px #e0f5fa; }
+.roleAnalyst .eventDot { background: #2563eb; box-shadow: 0 0 0 3px #e5efff; }
+.roleWriter .eventDot { background: #0f766e; box-shadow: 0 0 0 3px #e2f4f1; }
+
+.roleTag {
+  display: inline-flex;
+  padding: 1px 8px;
+  border-radius: 999px;
+  font-size: 10px;
+  font-weight: 600;
+}
+.roleTag.roleSupervisor { background: #f1e9fe; color: #6d28d9; }
+.roleTag.roleResearcher { background: #e0f5fa; color: #0e7490; }
+.roleTag.roleAnalyst { background: #e5efff; color: #1d4ed8; }
+.roleTag.roleWriter { background: #e2f4f1; color: #0f766e; }
+
+/* span 表格 */
+.tableWrap {
+  overflow-x: auto;
+  margin-top: 4px;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+}
+
+.table th,
+.table td {
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--border);
+  text-align: left;
+  white-space: nowrap;
+}
+
+.table th {
+  color: var(--muted);
+  font-weight: 600;
+  font-size: 11px;
+}
+
+.table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.num {
+  font-variant-numeric: tabular-nums;
+}
+
+.statusOk,
+.statusError,
+.statusBlocked {
+  display: inline-flex;
+  padding: 1px 8px;
+  border-radius: 999px;
+  font-size: 10px;
+  font-weight: 600;
+}
+.statusOk { background: #e7f6f2; color: var(--success); }
+.statusError { background: #feecea; color: var(--error); }
+.statusBlocked { background: #fff3e0; color: #b45309; }
+
+/* eval 指标 */
+.scoreGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 12px;
+  margin: 6px 0 14px;
+}
+
+.metric {
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface-soft);
+}
+
+.metricLabel {
+  display: block;
+  color: var(--muted);
+  font-size: 11px;
+  margin-bottom: 4px;
+}
+
+.metricValue {
+  font-size: 20px;
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.metricValue.good { color: var(--success); }
+.metricValue.bad { color: var(--error); }
+
+.caseRow {
+  padding: 12px 0;
+  border-bottom: 1px dashed var(--border);
+}
+.caseRow:last-child { border-bottom: 0; padding-bottom: 0; }
+
+.caseHead {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  font-size: 13px;
+}
+
+.pass,
+.fail {
+  padding: 1px 8px;
+  border-radius: 999px;
+  font-size: 10px;
+  font-weight: 700;
+}
+.pass { background: #e7f6f2; color: var(--success); }
+.fail { background: #feecea; color: var(--error); }
+
+.judgeList {
+  margin: 8px 0 0;
+  padding-left: 18px;
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+.riskHigh { color: var(--error); font-weight: 600; }
+.riskMedium { color: #b45309; font-weight: 600; }
+.riskLow { color: var(--success); font-weight: 600; }
+
+.regression {
+  padding: 12px;
+  border-left: 3px solid var(--error);
+  border-radius: 0 10px 10px 0;
+  background: #fff5f4;
+  margin-top: 10px;
+}
+.regression:first-of-type { margin-top: 0; }
+
+.regressionTitle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.regressionReason {
+  margin: 6px 0 0;
+  color: #9f1239;
+  font-size: 11px;
+}
+
+.badge {
+  display: inline-flex;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.danger {
+  color: var(--error);
+  font-weight: 600;
+}
+
+.empty {
+  margin: 0;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+@media (max-width: 900px) {
+  .table th:nth-child(n+5),
+  .table td:nth-child(n+5) { display: none; }
+  .eventTime { display: none; }
+}
